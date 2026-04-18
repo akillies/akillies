@@ -12,6 +12,8 @@ Pattern recognition at the edge of disruption. I operate at the boundary layer b
 
 **[AK Consulting](https://alexanderkline.com)** — Fractional CIO and innovation leadership for deep tech. Space, defense, robotics, health technology.
 
+**[Arcana Concept](https://arcanaconcept.com)** — Venture studio. Deep tech portfolio. Where I don't just advise — I build.
+
 ---
 
 Victoria, BC | [alexanderkline.com](https://alexanderkline.com)
